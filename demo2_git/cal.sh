@@ -6,4 +6,6 @@ adding of division from here
   
 12 % 5
 
+vaoidhg
+absiv
 
